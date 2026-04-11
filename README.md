@@ -26,15 +26,4 @@ Output
 User submits form → Email sent automatically
 
 Author
-
- Screenshots
-🔹 Workflow (n8n)
-Workflow
-
-🔹 Email Output
-Email
-
-🔹 Google Sheets Data
-Sheet
-
-Preeti
+Mehreen
