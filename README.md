@@ -26,7 +26,8 @@ Output
 User submits form → Email sent automatically
 
 Author
-📸 Screenshots
+
+ Screenshots
 🔹 Workflow (n8n)
 Workflow
 
